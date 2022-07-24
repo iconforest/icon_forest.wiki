@@ -1,7 +1,7 @@
 # IconForest app <img alt="apk" src="https://fastly.jsdelivr.net/gh/iconforest/icon_forest@main/readme_images/logo.png"/>
 
 - Search icons for your Flutter projects.
-- 160k+ icons from all pub.dev packages. 2k+ animated icons.
+- 160k+ icons from all pub.dev packages. (2k+ animated icons)
 - It's free.
 
 ---
