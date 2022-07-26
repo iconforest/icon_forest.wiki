@@ -19,24 +19,24 @@ Icons can be easily applied to your projects.
     <tr>
       <td align="center">
         <a
-          href="https://play.google.com/store/apps/details?id=com.flutterplay.iconforest"
+          href="https://iconforest.flutterplay.com/download/googleplay.php"
           ><img
             alt="Google Play"
-            src="https://fastly.jsdelivr.net/gh/iconforest/icon_forest@main/readme_images/download/googleplay.png"
+            src="https://raw.githubusercontent.com/iconforest/icon_forest/main/readme_images/download/googleplay.png"
         /></a>
       </td>
       <td align="center">
         <a href="https://iconforest.flutterplay.com/download/android.php"
           ><img
             alt="apk"
-            src="https://fastly.jsdelivr.net/gh/iconforest/icon_forest@main/readme_images/download/apk.png"
+            src="https://raw.githubusercontent.com/iconforest/icon_forest/main/readme_images/download/apk.png"
         /></a>
       </td>
       <td align="center">
-        <a href="https://apps.apple.com/app/iconforest/id1626186092"
+        <a href="https://iconforest.flutterplay.com/download/appstore.php"
           ><img
             alt="Appstore"
-            src="https://fastly.jsdelivr.net/gh/iconforest/icon_forest@main/readme_images/download/appstore.png"
+            src="https://raw.githubusercontent.com/iconforest/icon_forest/main/readme_images/download/appstore.png"
         /></a>
       </td>
     </tr>
@@ -44,19 +44,25 @@ Icons can be easily applied to your projects.
       <td align="center">
         <img
           alt="Google Play"
-          src="https://fastly.jsdelivr.net/gh/iconforest/icon_forest@main/readme_images/qr/qr_googleplay.png"
+          src="https://raw.githubusercontent.com/iconforest/icon_forest/main/readme_images/qr/qr_googleplay.png"
+          width="127"
+          height="127"
+        />
+      </td>
+      <td align="center">
+        <img
+          alt="apk"
+          src="https://raw.githubusercontent.com/iconforest/icon_forest/main/readme_images/qr/qr_apk.png"
+          width="127"
+          height="127"
         />
       </td>
       <td align="center">
         <img
           alt="Appstore"
-          src="https://fastly.jsdelivr.net/gh/iconforest/icon_forest@main/readme_images/qr/qr_apk.png"
-        />
-      </td>
-      <td align="center">
-        <img
-          alt="Appstore"
-          src="https://fastly.jsdelivr.net/gh/iconforest/icon_forest@main/readme_images/qr/qr_appstore.png"
+          src="https://raw.githubusercontent.com/iconforest/icon_forest/main/readme_images/qr/qr_appstore.png"
+          width="128"
+          height="128"
         />
       </td>
     </tr>
